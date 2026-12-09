@@ -10,7 +10,7 @@ services:
     image: apache/hadoop:3.5.0
     hostname: hadoop
     user: root                                     # full permissions in the shell (docker compose exec hadoop bash)
-    working_dir: /data                             # the shell starts in the shared data folder
+    working_dir: /data:z                             # the shell starts in the shared data folder
     environment:
       HDFS_NAMENODE_USER: root                     # Hadoop only runs its daemons as root if told so
       HDFS_DATANODE_USER: root
